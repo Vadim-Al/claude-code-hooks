@@ -1,0 +1,5 @@
+node_modules
+dist
+post-log.json
+pre-log.json
+.env
